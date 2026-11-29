@@ -1,0 +1,48 @@
+{
+  "name": "body-shape-formulas",
+  "version": "1.0.0",
+  "description": "Zero-dependency TypeScript/ESM library for deterministic body shape classification (FFIT 2004, WHO WHR, WHtR) and facial proportion geometry (Golden Ratio, Facial Thirds, fWHR, Gonial Angle, Bilateral Symmetry).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "keywords": [
+    "anthropometry",
+    "body-shape",
+    "ffit",
+    "waist-to-hip-ratio",
+    "waist-to-height-ratio",
+    "face-geometry",
+    "golden-ratio",
+    "gonial-angle",
+    "facial-thirds",
+    "mediapipe",
+    "typescript"
+  ],
+  "homepage": "https://bodytype.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/windyund/body-shape-formulas.git"
+  },
+  "bugs": {
+    "url": "https://github.com/windyund/body-shape-formulas/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
