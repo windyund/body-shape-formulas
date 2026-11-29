@@ -12,7 +12,7 @@ Want to test these formulas interactively in your browser without uploading any 
 
 | Formula Module | Live Tool |
 | --- | --- |
-| Women's FFIT (2004) & Men's Body Shapes | [Body Shape Calculator](https://bodytype.co/body-shape-calculator) |
+| Women's FFIT (2004) & Men's Body Shapes | [Body Shape Calculator](https://bodytype.co/) |
 | WHO (2008) Waist-to-Hip & Waist-to-Height | [Waist-to-Hip Ratio Calculator](https://bodytype.co/waist-to-hip-ratio-calculator) |
 | MediaPipe 478-Point Face Proportions | [Face Shape Calculator](https://bodytype.co/face-shape-calculator) |
 | Golden Ratio ($\varphi = 1.618$) Proximity | [Golden Ratio Face Calculator](https://bodytype.co/golden-ratio-face-calculator) |
